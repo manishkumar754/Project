@@ -1,0 +1,267 @@
+#-----------------------------------------------------------
+# Vivado v2018.2 (64-bit)
+# SW Build 2258646 on Thu Jun 14 20:03:12 MDT 2018
+# IP Build 2256618 on Thu Jun 14 22:10:49 MDT 2018
+# Start of session at: Mon Jun  5 15:46:45 2023
+# Process ID: 7096
+# Current directory: C:/Users/manis/Desktop/Verilog/PROJECT/parking_sysytem
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent7768 C:\Users\manis\Desktop\Verilog\PROJECT\parking_sysytem\parking_sysytem.xpr
+# Log file: C:/Users/manis/Desktop/Verilog/PROJECT/parking_sysytem/vivado.log
+# Journal file: C:/Users/manis/Desktop/Verilog/PROJECT/parking_sysytem\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/manis/Desktop/Verilog/PROJECT/parking_sysytem/parking_sysytem.xpr
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx2018/Vivado/2018.2/data/ip'.
+open_project: Time (s): cpu = 00:00:26 ; elapsed = 00:00:17 . Memory (MB): peak = 863.410 ; gain = 133.188
+update_compile_order -fileset sources_1
+synth_design -rtl -name rtl_1
+Command: synth_design -rtl -name rtl_1
+Starting synth_design
+Using part: xc7a100tcsg324-1
+Top: parking_system
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 967.527 ; gain = 85.918
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'parking_system' [C:/Users/manis/Desktop/Verilog/PROJECT/parking_sysytem/parking_sysytem.srcs/sources_1/new/parking_system.v:11]
+INFO: [Synth 8-6157] synthesizing module 'seven_segment' [C:/Users/manis/Desktop/Verilog/PROJECT/parking_sysytem/parking_sysytem.srcs/sources_1/new/parking_system.v:155]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/manis/Desktop/Verilog/PROJECT/parking_sysytem/parking_sysytem.srcs/sources_1/new/parking_system.v:160]
+INFO: [Synth 8-6155] done synthesizing module 'seven_segment' (1#1) [C:/Users/manis/Desktop/Verilog/PROJECT/parking_sysytem/parking_sysytem.srcs/sources_1/new/parking_system.v:155]
+INFO: [Synth 8-6157] synthesizing module 'slow_clock' [C:/Users/manis/Desktop/Verilog/PROJECT/parking_sysytem/parking_sysytem.srcs/sources_1/new/parking_system.v:138]
+INFO: [Synth 8-6155] done synthesizing module 'slow_clock' (2#1) [C:/Users/manis/Desktop/Verilog/PROJECT/parking_sysytem/parking_sysytem.srcs/sources_1/new/parking_system.v:138]
+WARNING: [Synth 8-6104] Input port 'clock' has an internal driver [C:/Users/manis/Desktop/Verilog/PROJECT/parking_sysytem/parking_sysytem.srcs/sources_1/new/parking_system.v:23]
+WARNING: [Synth 8-3848] Net slow_clock in module/entity parking_system does not have driver. [C:/Users/manis/Desktop/Verilog/PROJECT/parking_sysytem/parking_sysytem.srcs/sources_1/new/parking_system.v:22]
+INFO: [Synth 8-6155] done synthesizing module 'parking_system' (3#1) [C:/Users/manis/Desktop/Verilog/PROJECT/parking_sysytem/parking_sysytem.srcs/sources_1/new/parking_system.v:11]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 1008.238 ; gain = 126.629
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+WARNING: [Synth 8-3295] tying undriven pin sc1:clock to constant 0 [C:/Users/manis/Desktop/Verilog/PROJECT/parking_sysytem/parking_sysytem.srcs/sources_1/new/parking_system.v:23]
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 1008.238 ; gain = 126.629
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 1008.238 ; gain = 126.629
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [C:/Users/manis/Desktop/Verilog/PROJECT/parking_sysytem/parking_sysytem.srcs/constrs_1/new/parking_xdc.xdc]
+Finished Parsing XDC File [C:/Users/manis/Desktop/Verilog/PROJECT/parking_sysytem/parking_sysytem.srcs/constrs_1/new/parking_xdc.xdc]
+Completed Processing XDC Constraints
+
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+RTL Elaboration Complete:  : Time (s): cpu = 00:00:30 ; elapsed = 00:00:32 . Memory (MB): peak = 1361.797 ; gain = 480.188
+11 Infos, 3 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:30 ; elapsed = 00:00:33 . Memory (MB): peak = 1361.797 ; gain = 480.188
+place_ports {seg[7]} T10
+set_property IOSTANDARD LVCMOS18 [get_ports [list {seg[7]}]]
+place_ports {an[0]} U13
+place_ports {an[1]} K2
+place_ports {an[2]} T14
+place_ports {an[3]} P14
+startgroup
+set_property package_pin "" [get_ports [list  {seg[7]}]]
+place_ports {seg[0]} T10
+endgroup
+startgroup
+set_property package_pin "" [get_ports [list  {seg[6]}]]
+place_ports {seg[1]} R10
+endgroup
+startgroup
+set_property package_pin "" [get_ports [list  {seg[5]}]]
+place_ports {seg[2]} K16
+endgroup
+startgroup
+set_property package_pin "" [get_ports [list  {seg[4]}]]
+place_ports {seg[3]} K13
+endgroup
+place_ports {seg[4]} P15
+place_ports {seg[5]} T11
+place_ports {seg[6]} L18
+place_ports {seg[7]} H15
+save_constraints
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 2
+[Mon Jun  5 16:00:59 2023] Launched synth_1...
+Run output will be captured here: C:/Users/manis/Desktop/Verilog/PROJECT/parking_sysytem/parking_sysytem.runs/synth_1/runme.log
+[Mon Jun  5 16:00:59 2023] Launched impl_1...
+Run output will be captured here: C:/Users/manis/Desktop/Verilog/PROJECT/parking_sysytem/parking_sysytem.runs/impl_1/runme.log
+open_hw
+connect_hw_server
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+open_hw_target
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Digilent/210292745644A
+set_property PROGRAM.FILE {C:/Users/manis/Desktop/Verilog/PROJECT/parking_sysytem/parking_sysytem.runs/impl_1/parking_system.bit} [get_hw_devices xc7a100t_0]
+current_hw_device [get_hw_devices xc7a100t_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a100t_0] 0]
+INFO: [Labtools 27-1435] Device xc7a100t (JTAG device index = 0) is not programmed (DONE status = 0).
+set_property PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property PROGRAM.FILE {C:/Users/manis/Desktop/Verilog/PROJECT/parking_sysytem/parking_sysytem.runs/impl_1/parking_system.bit} [get_hw_devices xc7a100t_0]
+program_hw_devices [get_hw_devices xc7a100t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a100t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a100t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+WARNING: [Labtools 27-3361] The debug hub core was not detected.
+Resolution: 
+1. Make sure the clock connected to the debug hub (dbg_hub) core is a free running clock and is active.
+2. Make sure the BSCAN_SWITCH_USER_MASK device property in Vivado Hardware Manager reflects the user scan chain setting in the design and refresh the device.  To determine the user scan chain setting in the design, open the implemented design and use 'get_property C_USER_SCAN_CHAIN [get_debug_cores dbg_hub]'.
+For more details on setting the scan chain property, consult the Vivado Debug and Programming User Guide (UG908).
+ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Digilent/210292745644A
+close_hw
+refresh_design
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:05 . Memory (MB): peak = 2068.809 ; gain = 43.461
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'parking_system' [C:/Users/manis/Desktop/Verilog/PROJECT/parking_sysytem/parking_sysytem.srcs/sources_1/new/parking_system.v:11]
+INFO: [Synth 8-6157] synthesizing module 'seven_segment' [C:/Users/manis/Desktop/Verilog/PROJECT/parking_sysytem/parking_sysytem.srcs/sources_1/new/parking_system.v:153]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/manis/Desktop/Verilog/PROJECT/parking_sysytem/parking_sysytem.srcs/sources_1/new/parking_system.v:158]
+INFO: [Synth 8-6155] done synthesizing module 'seven_segment' (1#1) [C:/Users/manis/Desktop/Verilog/PROJECT/parking_sysytem/parking_sysytem.srcs/sources_1/new/parking_system.v:153]
+INFO: [Synth 8-6157] synthesizing module 'slow_clock' [C:/Users/manis/Desktop/Verilog/PROJECT/parking_sysytem/parking_sysytem.srcs/sources_1/new/parking_system.v:138]
+INFO: [Synth 8-6155] done synthesizing module 'slow_clock' (2#1) [C:/Users/manis/Desktop/Verilog/PROJECT/parking_sysytem/parking_sysytem.srcs/sources_1/new/parking_system.v:138]
+INFO: [Synth 8-6155] done synthesizing module 'parking_system' (3#1) [C:/Users/manis/Desktop/Verilog/PROJECT/parking_sysytem/parking_sysytem.srcs/sources_1/new/parking_system.v:11]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:06 . Memory (MB): peak = 2106.492 ; gain = 81.145
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:06 . Memory (MB): peak = 2106.492 ; gain = 81.145
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:06 . Memory (MB): peak = 2106.492 ; gain = 81.145
+---------------------------------------------------------------------------------
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [C:/Users/manis/Desktop/Verilog/PROJECT/parking_sysytem/parking_sysytem.srcs/constrs_1/new/parking_xdc.xdc]
+Finished Parsing XDC File [C:/Users/manis/Desktop/Verilog/PROJECT/parking_sysytem/parking_sysytem.srcs/constrs_1/new/parking_xdc.xdc]
+Completed Processing XDC Constraints
+
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+refresh_design: Time (s): cpu = 00:00:17 ; elapsed = 00:00:23 . Memory (MB): peak = 2119.668 ; gain = 94.320
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 2
+[Mon Jun  5 16:15:23 2023] Launched synth_1...
+Run output will be captured here: C:/Users/manis/Desktop/Verilog/PROJECT/parking_sysytem/parking_sysytem.runs/synth_1/runme.log
+[Mon Jun  5 16:15:23 2023] Launched impl_1...
+Run output will be captured here: C:/Users/manis/Desktop/Verilog/PROJECT/parking_sysytem/parking_sysytem.runs/impl_1/runme.log
+open_hw
+connect_hw_server
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+open_hw_target
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Digilent/210292745644A
+set_property PROGRAM.FILE {C:/Users/manis/Desktop/Verilog/PROJECT/parking_sysytem/parking_sysytem.runs/impl_1/parking_system.bit} [get_hw_devices xc7a100t_0]
+current_hw_device [get_hw_devices xc7a100t_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a100t_0] 0]
+INFO: [Labtools 27-1435] Device xc7a100t (JTAG device index = 0) is not programmed (DONE status = 0).
+set_property PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property PROGRAM.FILE {C:/Users/manis/Desktop/Verilog/PROJECT/parking_sysytem/parking_sysytem.runs/impl_1/parking_system.bit} [get_hw_devices xc7a100t_0]
+program_hw_devices [get_hw_devices xc7a100t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a100t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a100t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+WARNING: [Labtools 27-3361] The debug hub core was not detected.
+Resolution: 
+1. Make sure the clock connected to the debug hub (dbg_hub) core is a free running clock and is active.
+2. Make sure the BSCAN_SWITCH_USER_MASK device property in Vivado Hardware Manager reflects the user scan chain setting in the design and refresh the device.  To determine the user scan chain setting in the design, open the implemented design and use 'get_property C_USER_SCAN_CHAIN [get_debug_cores dbg_hub]'.
+For more details on setting the scan chain property, consult the Vivado Debug and Programming User Guide (UG908).
+ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Digilent/210292745644A
+close_hw
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 2
+[Mon Jun  5 16:24:57 2023] Launched synth_1...
+Run output will be captured here: C:/Users/manis/Desktop/Verilog/PROJECT/parking_sysytem/parking_sysytem.runs/synth_1/runme.log
+[Mon Jun  5 16:24:57 2023] Launched impl_1...
+Run output will be captured here: C:/Users/manis/Desktop/Verilog/PROJECT/parking_sysytem/parking_sysytem.runs/impl_1/runme.log
+open_hw
+connect_hw_server
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+open_hw_target
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Digilent/210292745644A
+set_property PROGRAM.FILE {C:/Users/manis/Desktop/Verilog/PROJECT/parking_sysytem/parking_sysytem.runs/impl_1/parking_system.bit} [get_hw_devices xc7a100t_0]
+current_hw_device [get_hw_devices xc7a100t_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a100t_0] 0]
+INFO: [Labtools 27-1435] Device xc7a100t (JTAG device index = 0) is not programmed (DONE status = 0).
+set_property PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property PROGRAM.FILE {C:/Users/manis/Desktop/Verilog/PROJECT/parking_sysytem/parking_sysytem.runs/impl_1/parking_system.bit} [get_hw_devices xc7a100t_0]
+program_hw_devices [get_hw_devices xc7a100t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a100t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a100t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+WARNING: [Labtools 27-3361] The debug hub core was not detected.
+Resolution: 
+1. Make sure the clock connected to the debug hub (dbg_hub) core is a free running clock and is active.
+2. Make sure the BSCAN_SWITCH_USER_MASK device property in Vivado Hardware Manager reflects the user scan chain setting in the design and refresh the device.  To determine the user scan chain setting in the design, open the implemented design and use 'get_property C_USER_SCAN_CHAIN [get_debug_cores dbg_hub]'.
+For more details on setting the scan chain property, consult the Vivado Debug and Programming User Guide (UG908).
+ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Digilent/210292745644A
+close_hw
+startgroup
+set_property package_pin "" [get_ports [list  {an[3]}]]
+place_ports {an[0]} P14
+endgroup
+startgroup
+set_property package_pin "" [get_ports [list  {an[2]}]]
+place_ports {an[1]} T14
+endgroup
+place_ports {an[2]} K2
+place_ports {an[3]} U13
+save_constraints -force
+reset_run impl_1
+launch_runs impl_1 -to_step write_bitstream -jobs 2
+[Mon Jun  5 16:31:11 2023] Launched impl_1...
+Run output will be captured here: C:/Users/manis/Desktop/Verilog/PROJECT/parking_sysytem/parking_sysytem.runs/impl_1/runme.log
+open_hw
+connect_hw_server
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+open_hw_target
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Digilent/210292745644A
+set_property PROGRAM.FILE {C:/Users/manis/Desktop/Verilog/PROJECT/parking_sysytem/parking_sysytem.runs/impl_1/parking_system.bit} [get_hw_devices xc7a100t_0]
+current_hw_device [get_hw_devices xc7a100t_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a100t_0] 0]
+INFO: [Labtools 27-1435] Device xc7a100t (JTAG device index = 0) is not programmed (DONE status = 0).
+set_property PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property PROGRAM.FILE {C:/Users/manis/Desktop/Verilog/PROJECT/parking_sysytem/parking_sysytem.runs/impl_1/parking_system.bit} [get_hw_devices xc7a100t_0]
+program_hw_devices [get_hw_devices xc7a100t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a100t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a100t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+WARNING: [Labtools 27-3361] The debug hub core was not detected.
+Resolution: 
+1. Make sure the clock connected to the debug hub (dbg_hub) core is a free running clock and is active.
+2. Make sure the BSCAN_SWITCH_USER_MASK device property in Vivado Hardware Manager reflects the user scan chain setting in the design and refresh the device.  To determine the user scan chain setting in the design, open the implemented design and use 'get_property C_USER_SCAN_CHAIN [get_debug_cores dbg_hub]'.
+For more details on setting the scan chain property, consult the Vivado Debug and Programming User Guide (UG908).
+ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Digilent/210292745644A
+exit
+INFO: [Common 17-206] Exiting Vivado at Mon Jun  5 16:37:04 2023...

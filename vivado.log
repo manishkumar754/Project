@@ -1,0 +1,94 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Sat Aug 16 19:15:44 2025
+# Process ID: 10308
+# Current directory: C:/Users/manis/Desktop/RTL_Semester/Verilog/PROJECT/parking_sysytem
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent1220 C:\Users\manis\Desktop\RTL_Semester\Verilog\PROJECT\parking_sysytem\parking_sysytem.xpr
+# Log file: C:/Users/manis/Desktop/RTL_Semester/Verilog/PROJECT/parking_sysytem/vivado.log
+# Journal file: C:/Users/manis/Desktop/RTL_Semester/Verilog/PROJECT/parking_sysytem\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project -part xc7z010iclg225-1L C:/Users/manis/Desktop/RTL_Semester/Verilog/PROJECT/parking_sysytem/parking_sysytem.xpr
+INFO: [Project 1-313] Project file moved from 'C:/Users/manis/Desktop/Verilog/PROJECT/parking_sysytem' since last save.
+Scanning sources...
+Finished scanning sources
+INFO: [Project 1-573] Overriding 'synth_1' run's part, 'xc7a100tcsg324-1', with new part: 'xc7z010iclg225-1L'.
+INFO: [Project 1-573] Overriding 'impl_1' run's part, 'xc7a100tcsg324-1', with new part: 'xc7z010iclg225-1L'.
+INFO: [Project 1-563] Overriding project part, 'xc7a100tcsg324-1', with new part: 'xc7z010iclg225-1L'.
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2018.3/data/ip'.
+open_project: Time (s): cpu = 00:00:24 ; elapsed = 00:00:17 . Memory (MB): peak = 713.230 ; gain = 123.434
+update_compile_order -fileset sources_1
+synth_design -rtl -name rtl_1
+Command: synth_design -rtl -name rtl_1
+Starting synth_design
+Using part: xc7z010iclg225-1L
+Top: parking_system
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 815.766 ; gain = 55.168
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'parking_system' [C:/Users/manis/Desktop/RTL_Semester/Verilog/PROJECT/parking_sysytem/parking_sysytem.srcs/sources_1/new/parking_system.v:6]
+INFO: [Synth 8-6157] synthesizing module 'seven_segment' [C:/Users/manis/Desktop/RTL_Semester/Verilog/PROJECT/parking_sysytem/parking_sysytem.srcs/sources_1/new/parking_system.v:148]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/manis/Desktop/RTL_Semester/Verilog/PROJECT/parking_sysytem/parking_sysytem.srcs/sources_1/new/parking_system.v:153]
+INFO: [Synth 8-6155] done synthesizing module 'seven_segment' (1#1) [C:/Users/manis/Desktop/RTL_Semester/Verilog/PROJECT/parking_sysytem/parking_sysytem.srcs/sources_1/new/parking_system.v:148]
+INFO: [Synth 8-6157] synthesizing module 'slow_clock' [C:/Users/manis/Desktop/RTL_Semester/Verilog/PROJECT/parking_sysytem/parking_sysytem.srcs/sources_1/new/parking_system.v:133]
+INFO: [Synth 8-6155] done synthesizing module 'slow_clock' (2#1) [C:/Users/manis/Desktop/RTL_Semester/Verilog/PROJECT/parking_sysytem/parking_sysytem.srcs/sources_1/new/parking_system.v:133]
+INFO: [Synth 8-6155] done synthesizing module 'parking_system' (3#1) [C:/Users/manis/Desktop/RTL_Semester/Verilog/PROJECT/parking_sysytem/parking_sysytem.srcs/sources_1/new/parking_system.v:6]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 858.043 ; gain = 97.445
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:07 ; elapsed = 00:00:09 . Memory (MB): peak = 858.043 ; gain = 97.445
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:07 ; elapsed = 00:00:09 . Memory (MB): peak = 858.043 ; gain = 97.445
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xc7z010iclg225-1L
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [C:/Users/manis/Desktop/RTL_Semester/Verilog/PROJECT/parking_sysytem/parking_sysytem.srcs/constrs_1/new/parking_xdc.xdc]
+CRITICAL WARNING: [Common 17-69] Command failed: 'L16' is not a valid site or package pin name. [C:/Users/manis/Desktop/RTL_Semester/Verilog/PROJECT/parking_sysytem/parking_sysytem.srcs/constrs_1/new/parking_xdc.xdc:4]
+CRITICAL WARNING: [Common 17-69] Command failed: 'M13' is not a valid site or package pin name. [C:/Users/manis/Desktop/RTL_Semester/Verilog/PROJECT/parking_sysytem/parking_sysytem.srcs/constrs_1/new/parking_xdc.xdc:5]
+CRITICAL WARNING: [Common 17-69] Command failed: 'R17' is not a valid site or package pin name. [C:/Users/manis/Desktop/RTL_Semester/Verilog/PROJECT/parking_sysytem/parking_sysytem.srcs/constrs_1/new/parking_xdc.xdc:7]
+CRITICAL WARNING: [Common 17-69] Command failed: 'H17' is not a valid site or package pin name. [C:/Users/manis/Desktop/RTL_Semester/Verilog/PROJECT/parking_sysytem/parking_sysytem.srcs/constrs_1/new/parking_xdc.xdc:29]
+CRITICAL WARNING: [Common 17-69] Command failed: 'R18' is not a valid site or package pin name. [C:/Users/manis/Desktop/RTL_Semester/Verilog/PROJECT/parking_sysytem/parking_sysytem.srcs/constrs_1/new/parking_xdc.xdc:33]
+CRITICAL WARNING: [Common 17-69] Command failed: 'T14' is not a valid site or package pin name. [C:/Users/manis/Desktop/RTL_Semester/Verilog/PROJECT/parking_sysytem/parking_sysytem.srcs/constrs_1/new/parking_xdc.xdc:35]
+CRITICAL WARNING: [Common 17-69] Command failed: 'T10' is not a valid site or package pin name. [C:/Users/manis/Desktop/RTL_Semester/Verilog/PROJECT/parking_sysytem/parking_sysytem.srcs/constrs_1/new/parking_xdc.xdc:36]
+CRITICAL WARNING: [Common 17-69] Command failed: 'K16' is not a valid site or package pin name. [C:/Users/manis/Desktop/RTL_Semester/Verilog/PROJECT/parking_sysytem/parking_sysytem.srcs/constrs_1/new/parking_xdc.xdc:38]
+CRITICAL WARNING: [Common 17-69] Command failed: 'T11' is not a valid site or package pin name. [C:/Users/manis/Desktop/RTL_Semester/Verilog/PROJECT/parking_sysytem/parking_sysytem.srcs/constrs_1/new/parking_xdc.xdc:43]
+CRITICAL WARNING: [Common 17-69] Command failed: 'L18' is not a valid site or package pin name. [C:/Users/manis/Desktop/RTL_Semester/Verilog/PROJECT/parking_sysytem/parking_sysytem.srcs/constrs_1/new/parking_xdc.xdc:44]
+CRITICAL WARNING: [Common 17-69] Command failed: 'H15' is not a valid site or package pin name. [C:/Users/manis/Desktop/RTL_Semester/Verilog/PROJECT/parking_sysytem/parking_sysytem.srcs/constrs_1/new/parking_xdc.xdc:45]
+CRITICAL WARNING: [Common 17-69] Command failed: 'U13' is not a valid site or package pin name. [C:/Users/manis/Desktop/RTL_Semester/Verilog/PROJECT/parking_sysytem/parking_sysytem.srcs/constrs_1/new/parking_xdc.xdc:48]
+Finished Parsing XDC File [C:/Users/manis/Desktop/RTL_Semester/Verilog/PROJECT/parking_sysytem/parking_sysytem.srcs/constrs_1/new/parking_xdc.xdc]
+Completed Processing XDC Constraints
+
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1160.117 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+RTL Elaboration Complete:  : Time (s): cpu = 00:00:32 ; elapsed = 00:00:27 . Memory (MB): peak = 1198.016 ; gain = 437.418
+11 Infos, 0 Warnings, 12 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:33 ; elapsed = 00:00:27 . Memory (MB): peak = 1198.016 ; gain = 437.906
+write_schematic -format pdf -orientation landscape C:/Users/manis/Desktop/RTL_Semester/Verilog/PROJECT/parking_sysytem/schematic_1.pdf
+C:/Users/manis/Desktop/RTL_Semester/Verilog/PROJECT/parking_sysytem/schematic_1.pdf
+write_schematic -format pdf -orientation portrait -scope visible C:/Users/manis/Desktop/RTL_Semester/Verilog/PROJECT/parking_sysytem/schematic.+1.pdf
+C:/Users/manis/Desktop/RTL_Semester/Verilog/PROJECT/parking_sysytem/schematic.+1.pdf
+exit
+INFO: [Common 17-206] Exiting Vivado at Sat Aug 16 21:00:17 2025...
